@@ -1,6 +1,6 @@
 name: ขอใบเสนอราคา / ให้ติดตั้งให้
 description: ขอใบเสนอราคาเป็นลายลักษณ์อักษร หรือให้ติดตั้ง+ย้ายข้อมูลให้เสร็จ (Quotation / installation request)
-title: "[ใบเสนอราคา] "
+title: '[ใบเสนอราคา] '
 body:
   - type: markdown
     attributes:
